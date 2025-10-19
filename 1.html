@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ЛР №21-22: Адаптивный макет Bootstrap</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" 
+          integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+
+    <style>
+        .row > div {
+            padding: 15px;
+            border: 1px solid #dee2e6;
+            background-color: #f8f9fa;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .jumbotron {
+            padding: 30px;
+            background-color: #e9ecef;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container"> 
+        
+        <div class="jumbotron">
+            <h1>Верстка Bootstrap 3</h1>
+            <p>Адаптивный каркас с компонентами. (ЛР 21-22)</p>
+        </div>
+
+        <div class="row">
+            <h3>1. Адаптивная сетка</h3>
+            <p>Размеры колонок на разных устройствах:</p>
+            
+            <div class="col-md-4 col-sm-6 col-xs-12">
+                Блок 1 (col-md-4)
+            </div>
+            <div class="col-md-4 col-sm-6 col-xs-12">
+                Блок 2 (col-md-4)
+            </div>
+            <div class="col-md-4 col-sm-12 col-xs-12">
+                Блок 3 (col-md-4)
+            </div>
+        </div>
+        
+        <hr>
+
+        <div class="row">
+            <h3>2. Компоненты</h3>
+            
+            <div class="col-md-4">
+                <div class="dropdown">
+                    <button class="btn btn-primary dropdown-toggle" type="button" data-toggle="dropdown">
+                        Выпадающий список 
+                        <span class="caret"></span>
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Действие 1</a></li>
+                        <li><a href="#">Действие 2</a></li>
+                        <li class="divider"></li>
+                        <li><a href="#">Разделенное действие</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <p>Индикатор процесса (75%):</p>
+                <div class="progress">
+                    <div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="75"
+                         aria-valuemin="0" aria-valuemax="100" style="width: 75%">
+                        75% Завершено
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="row">
+            <h3>3. Миниатюра и Модальное окно</h3>
+
+            <div class="col-md-6">
+                <div class="thumbnail">
+                    <div style="height: 150px; background-color: #6c757d; color: white; line-height: 150px;">
+                        [Миниатюра]
+                    </div>
+                    <div class="caption">
+                        <h4>Заголовок миниатюры</h4>
+                        <p>Краткое описание содержимого карточки.</p>
+                        <p>
+                            <a href="#" class="btn btn-danger" role="button" data-toggle="modal" data-target="#myModal">
+                                Открыть Модальное окно
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div> <div id="myModal" class="modal fade" role="dialog">
+      <div class="modal-dialog">
+
+        <div class="modal-content">
+          <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal">&times;</button>
+            <h4 class="modal-title">Модальное окно Bootstrap</h4>
+          </div>
+          <div class="modal-body">
+            <p>Это пример всплывающего окна, которое можно вызвать с помощью кнопки.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-default" data-dismiss="modal">Закрыть</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" 
+            integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
+
+</body>
+</html>
